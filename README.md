@@ -45,3 +45,6 @@ Key analysis areas:
 
 ## Author
 Created as a beginner Data Analytics portfolio project.
+## Dashboard Preview
+
+![Airline Delays Dashboard](./airline-dashboard.jpg)
